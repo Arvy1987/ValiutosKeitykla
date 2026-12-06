@@ -22,7 +22,7 @@ int main() {
     cout << "1. Palyginti valiutu kursus\n";
     cout << "2. Pirkti valiuta\n";
     cout << "3. Parduoti valiuta\n";
-    cout << "0. Iseiti\n";
+    cout << "4. Iseiti\n";
     cout << "Pasirinkite veiksma: ";
 
     cin >> pasirinkimas;
@@ -103,7 +103,7 @@ int main() {
                 }
             }
         }
-            }else if (pasirinkimas == 0) {
+            }else if (pasirinkimas == 4) {
         cout << "Programa baigia darba.\n";
     } else {
         cout << "Neteisingas pasirinkimas!\n";
